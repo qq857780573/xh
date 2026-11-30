@@ -1,0 +1,8 @@
+name = "xh-edge"
+main = "_worker.js"
+compatibility_date = "2025-11-04"
+keep_vars = true
+
+[[kv_namespaces]]
+binding = "KV"
+id = "01d6c8ec1ed54206adc0ddcb0c7ec805"
